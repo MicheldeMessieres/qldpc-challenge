@@ -2,8 +2,8 @@
  "caveat": "no_match means the index holds no match, not that the code is unpublished: two sparse generating sets of one stabilizer group can have non-isomorphic Tanner graphs",
  "counts": {
   "literature": 489,
-  "no_match": 2584,
-  "not_derived": 374,
+  "no_match": 2575,
+  "not_derived": 432,
   "parameters_only": 465
  },
  "derivation_version": 1,
@@ -323,6 +323,10 @@
   },
   "102-6-13": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "102-68-2": {
+   "bucket": "not_derived",
    "matches": []
   },
   "102-8-6": {
@@ -1182,6 +1186,10 @@
     }
    ]
   },
+  "114-76-2": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "115-23-1": {
    "bucket": "no_match",
    "matches": []
@@ -1238,6 +1246,10 @@
      "xz_swapped": false
     }
    ]
+  },
+  "116-58-2": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "117-13-6": {
    "bucket": "no_match",
@@ -1741,6 +1753,10 @@
      "xz_swapped": false
     }
    ]
+  },
+  "120-4-16": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "120-40-2": {
    "bucket": "literature",
@@ -2444,6 +2460,10 @@
     }
    ]
   },
+  "128-36-6": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "128-40-2": {
    "bucket": "literature",
    "matches": [
@@ -2997,6 +3017,10 @@
    "matches": []
   },
   "138-71-6": {
+   "bucket": "not_derived",
+   "matches": []
+  },
+  "138-92-2": {
    "bucket": "not_derived",
    "matches": []
   },
@@ -3783,6 +3807,10 @@
      "source": "codetables"
     }
    ]
+  },
+  "148-74-2": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "149-21-3": {
    "bucket": "parameters_only",
@@ -4669,6 +4697,10 @@
    ]
   },
   "164-43-10": {
+   "bucket": "not_derived",
+   "matches": []
+  },
+  "164-82-2": {
    "bucket": "not_derived",
    "matches": []
   },
@@ -5881,6 +5913,10 @@
   },
   "186-12-19": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "186-124-2": {
+   "bucket": "not_derived",
    "matches": []
   },
   "186-14-15": {
@@ -7273,6 +7309,10 @@
     }
    ]
   },
+  "21-7-4": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "210-10-16": {
    "bucket": "no_match",
    "matches": []
@@ -7622,6 +7662,10 @@
   },
   "221-79-2": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "222-148-2": {
+   "bucket": "not_derived",
    "matches": []
   },
   "222-4-21": {
@@ -8175,6 +8219,10 @@
     }
    ]
   },
+  "24-6-4-s": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "24-8-3": {
    "bucket": "literature",
    "matches": [
@@ -8530,6 +8578,10 @@
    "bucket": "not_derived",
    "matches": []
   },
+  "246-164-2": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "246-4-22": {
    "bucket": "parameters_only",
    "matches": [
@@ -8594,6 +8646,10 @@
   },
   "248-16-22": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "248-186-2": {
+   "bucket": "not_derived",
    "matches": []
   },
   "248-20-13": {
@@ -9052,6 +9108,14 @@
    "bucket": "no_match",
    "matches": []
   },
+  "256-68-12-b": {
+   "bucket": "not_derived",
+   "matches": []
+  },
+  "257-121-10": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "257-89-5": {
    "bucket": "no_match",
    "matches": []
@@ -9154,6 +9218,10 @@
      "xz_swapped": false
     }
    ]
+  },
+  "262-2-27": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "263-4-25": {
    "bucket": "no_match",
@@ -9455,6 +9523,10 @@
     }
    ]
   },
+  "276-98-14-b": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "277-14-4": {
    "bucket": "no_match",
    "matches": []
@@ -9555,6 +9627,10 @@
      "xz_swapped": false
     }
    ]
+  },
+  "28-14-2-b": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "28-15-1": {
    "bucket": "no_match",
@@ -10213,6 +10289,10 @@
   },
   "295-81-7": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "296-222-2": {
+   "bucket": "not_derived",
    "matches": []
   },
   "296-78-12": {
@@ -10904,6 +10984,10 @@
     }
    ]
   },
+  "31-16-5": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "31-21-3": {
    "bucket": "parameters_only",
    "matches": [
@@ -11556,6 +11640,10 @@
     }
    ]
   },
+  "33-11-7": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "33-2-7": {
    "bucket": "not_derived",
    "matches": []
@@ -11798,6 +11886,10 @@
   },
   "34-11-1": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "34-12-7": {
+   "bucket": "not_derived",
    "matches": []
   },
   "34-16-4": {
@@ -12520,6 +12612,10 @@
     }
    ]
   },
+  "36-18-2-b": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "36-19-3": {
    "bucket": "no_match",
    "matches": []
@@ -12590,6 +12686,10 @@
   },
   "36-24-2": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "36-26-4": {
+   "bucket": "not_derived",
    "matches": []
   },
   "36-28-1": {
@@ -13171,6 +13271,10 @@
    "bucket": "no_match",
    "matches": []
   },
+  "370-80-22-b": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "371-10-29": {
    "bucket": "no_match",
    "matches": []
@@ -13279,8 +13383,8 @@
    "bucket": "no_match",
    "matches": []
   },
-  "377-4-47": {
-   "bucket": "no_match",
+  "377-4-44": {
+   "bucket": "not_derived",
    "matches": []
   },
   "378-10-48": {
@@ -13688,8 +13792,8 @@
    "bucket": "no_match",
    "matches": []
   },
-  "390-6-48": {
-   "bucket": "no_match",
+  "390-6-47": {
+   "bucket": "not_derived",
    "matches": []
   },
   "390-68-26": {
@@ -14191,12 +14295,16 @@
    "bucket": "no_match",
    "matches": []
   },
+  "402-137-22": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "402-203-9": {
    "bucket": "not_derived",
    "matches": []
   },
-  "402-6-50": {
-   "bucket": "no_match",
+  "402-6-47": {
+   "bucket": "not_derived",
    "matches": []
   },
   "404-4-34": {
@@ -14730,8 +14838,8 @@
    "bucket": "no_match",
    "matches": []
   },
-  "421-2-37": {
-   "bucket": "no_match",
+  "421-2-36": {
+   "bucket": "not_derived",
    "matches": []
   },
   "422-2-20": {
@@ -14798,6 +14906,10 @@
   },
   "429-77-19": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "43-1-13": {
+   "bucket": "not_derived",
    "matches": []
   },
   "43-6-2": {
@@ -14997,6 +15109,10 @@
      "xz_swapped": false
     }
    ]
+  },
+  "44-22-2-b": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "44-24-2": {
    "bucket": "literature",
@@ -15553,6 +15669,10 @@
   },
   "472-122-16": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "474-161-24": {
+   "bucket": "not_derived",
    "matches": []
   },
   "474-18-18": {
@@ -16200,6 +16320,10 @@
    "bucket": "no_match",
    "matches": []
   },
+  "49-33-5": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "49-7-2": {
    "bucket": "parameters_only",
    "matches": [
@@ -16681,6 +16805,10 @@
    "bucket": "no_match",
    "matches": []
   },
+  "512-132-16": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "512-174-8": {
    "bucket": "no_match",
    "matches": []
@@ -16781,8 +16909,8 @@
    "bucket": "no_match",
    "matches": []
   },
-  "518-2-74": {
-   "bucket": "no_match",
+  "518-2-72": {
+   "bucket": "not_derived",
    "matches": []
   },
   "518-228-16": {
@@ -16855,6 +16983,10 @@
      "xz_swapped": false
     }
    ]
+  },
+  "52-26-2-b": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "52-28-2": {
    "bucket": "literature",
@@ -17152,6 +17284,10 @@
   },
   "54-36-2": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "54-36-2-b": {
+   "bucket": "not_derived",
    "matches": []
   },
   "54-36-3": {
@@ -18058,6 +18194,10 @@
   },
   "580-4-43": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "582-197-59": {
+   "bucket": "not_derived",
    "matches": []
   },
   "582-30-5": {
@@ -19297,8 +19437,16 @@
    "bucket": "no_match",
    "matches": []
   },
+  "636-106-24": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "636-2-81": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "636-218-20": {
+   "bucket": "not_derived",
    "matches": []
   },
   "636-6-11": {
@@ -19789,8 +19937,8 @@
    "bucket": "no_match",
    "matches": []
   },
-  "656-2-72": {
-   "bucket": "no_match",
+  "656-2-68": {
+   "bucket": "not_derived",
    "matches": []
   },
   "656-64-24": {
@@ -19881,6 +20029,10 @@
   },
   "66-44-2": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "66-44-2-b": {
+   "bucket": "not_derived",
    "matches": []
   },
   "66-6-10": {
@@ -20086,6 +20238,10 @@
    "bucket": "no_match",
    "matches": []
   },
+  "674-126-80": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "674-128-77": {
    "bucket": "no_match",
    "matches": []
@@ -20118,8 +20274,8 @@
    "bucket": "no_match",
    "matches": []
   },
-  "674-170-73-b": {
-   "bucket": "no_match",
+  "674-170-72": {
+   "bucket": "not_derived",
    "matches": []
   },
   "674-42-92": {
@@ -20150,6 +20306,10 @@
    "bucket": "no_match",
    "matches": []
   },
+  "674-86-87-b": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "674-86-88": {
    "bucket": "no_match",
    "matches": []
@@ -20162,8 +20322,8 @@
    "bucket": "no_match",
    "matches": []
   },
-  "674-86-90": {
-   "bucket": "no_match",
+  "674-86-90-w16": {
+   "bucket": "not_derived",
    "matches": []
   },
   "675-139-8": {
@@ -20202,6 +20362,14 @@
    "bucket": "no_match",
    "matches": []
   },
+  "678-113-31": {
+   "bucket": "not_derived",
+   "matches": []
+  },
+  "678-229-22": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "678-6-84": {
    "bucket": "no_match",
    "matches": []
@@ -20231,6 +20399,10 @@
      "xz_swapped": false
     }
    ]
+  },
+  "68-34-2-b": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "68-36-2": {
    "bucket": "literature",
@@ -20370,6 +20542,14 @@
    "bucket": "no_match",
    "matches": []
   },
+  "682-40-86": {
+   "bucket": "not_derived",
+   "matches": []
+  },
+  "682-62-82": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "682-62-92": {
    "bucket": "no_match",
    "matches": []
@@ -20382,8 +20562,8 @@
    "bucket": "no_match",
    "matches": []
   },
-  "682-92-68": {
-   "bucket": "no_match",
+  "682-92-64-b": {
+   "bucket": "not_derived",
    "matches": []
   },
   "684-10-90": {
@@ -20500,6 +20680,10 @@
   },
   "691-11-9": {
    "bucket": "no_match",
+   "matches": []
+  },
+  "692-348-96": {
+   "bucket": "not_derived",
    "matches": []
   },
   "693-13-16": {
@@ -21573,6 +21757,10 @@
      "xz_swapped": false
     }
    ]
+  },
+  "76-38-2-b": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "76-4-10": {
    "bucket": "literature",
@@ -22791,6 +22979,10 @@
     }
    ]
   },
+  "84-6-6-b": {
+   "bucket": "not_derived",
+   "matches": []
+  },
   "84-61-2": {
    "bucket": "no_match",
    "matches": []
@@ -23706,6 +23898,10 @@
      "xz_swapped": false
     }
    ]
+  },
+  "92-46-2-b": {
+   "bucket": "not_derived",
+   "matches": []
   },
   "92-48-2": {
    "bucket": "no_match",
