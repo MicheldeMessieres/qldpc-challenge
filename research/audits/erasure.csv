@@ -1,4 +1,5 @@
 slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
+10-1-4,10,1,4,4,stabilizer,True,4,0.002
 10-2-3-b,10,2,3,4,CSS,True,3,0.02
 10-2-3-c,10,2,3,4,CSS,True,3,0.02
 10-2-4,10,2,4,6,stabilizer,True,4,0.008
@@ -16,6 +17,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 10-7-1,10,7,1,6,CSS,True,1,0.485
 10-7-2,10,7,2,10,CSS,True,2,0.266
 10-8-1,10,8,1,6,CSS,True,1,0.65
+10-8-2,10,8,2,10,CSS,True,2,0.266
 100-2-10-b,100,2,10,4,CSS,True,10,0.0
 100-2-10-c,100,2,10,4,CSS,True,10,0.0
 100-2-10,100,2,10,4,CSS,True,10,0.0
@@ -113,6 +115,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 108-8-14,108,8,14,8,CSS,True,14,0.0
 108-8-6,108,8,6,6,CSS,True,6,0.0
 109-35-6,109,35,6,10,CSS,True,6,0.0
+11-1-5,11,1,5,6,stabilizer,True,5,0.004
 11-3-3-b,11,3,3,6,CSS,True,3,0.026
 11-3-3-c,11,3,3,6,CSS,True,3,0.027
 11-3-3-d,11,3,3,6,CSS,True,3,0.019
@@ -213,6 +216,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 12-1-4-e,12,1,4,4,stabilizer,True,4,0.003
 12-10-1-cc,12,10,1,8,CSS,True,1,0.707
 12-10-1,12,10,1,8,CSS,True,1,0.585
+12-10-2,12,10,2,12,CSS,True,2,0.339
 12-2-3,12,2,3,4,CSS,True,3,0.017
 12-2-4-b,12,2,4,6,CSS,True,4,0.008
 12-2-4-c,12,2,4,6,CSS,True,4,0.006
@@ -268,6 +272,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 120-34-5,120,34,5,6,CSS,True,5,0.01
 120-35-4,120,35,4,6,CSS,True,4,0.013
 120-36-2,120,36,2,7,CSS,True,2,0.68
+120-36-6,120,36,6,11,CSS,True,6,0.002
 120-37-4,120,37,4,6,CSS,True,4,0.018
 120-4-15,120,4,15,7,CSS,True,15,0.0
 120-4-16,120,4,16,8,CSS,True,16,0.0
@@ -435,6 +440,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 136-6-16,136,6,16,8,CSS,True,16,0.0
 136-6-17,136,6,17,12,CSS,True,17,0.0
 136-68-2,136,68,2,8,CSS,True,2,0.573
+136-7-4,136,7,4,4,CSS,True,4,0.007
 136-70-2,136,70,2,8,CSS,True,2,0.821
 136-8-15,136,8,15,8,CSS,True,15,0.0
 137-1-17,137,1,17,6,stabilizer,True,17,0.0
@@ -445,6 +451,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 139-7-5,139,7,5,4,CSS,True,5,0.005
 139-94-2,139,94,2,12,CSS,True,2,0.759
 14-10-1,14,10,1,5,CSS,True,1,0.649
+14-12-2,14,12,2,14,CSS,True,2,0.428
 14-2-3,14,2,3,4,CSS,True,3,0.018
 14-3-3,14,3,3,4,stabilizer,True,3,0.031
 14-5-2,14,5,2,4,CSS,True,2,0.175
@@ -533,6 +540,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 148-39-12,148,39,12,8,stabilizer,True,12,0.0
 148-4-18,148,4,18,8,CSS,True,18,0.0
 148-44-4,148,44,4,20,CSS,True,4,0.096
+148-48-6,148,48,6,13,CSS,True,6,0.002
 148-74-2,148,74,2,4,CSS,True,2,0.94
 149-21-3,149,21,3,4,CSS,True,3,0.145
 15-3-3,15,3,3,4,CSS,True,3,0.024
@@ -545,11 +553,13 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 150-16-8,150,16,8,6,CSS,True,8,0.0
 150-24-13,150,24,13,9,CSS,True,13,0.0
 150-30-10,150,30,10,9,CSS,True,10,0.0
+150-30-8,150,30,8,6,CSS,True,8,0.0
 150-32-6,150,32,6,5,CSS,True,6,0.001
 150-33-14,150,33,14,10,stabilizer,True,14,0.0
 150-33-16,150,33,16,10,stabilizer,True,16,0.0
 150-33-6,150,33,6,7,CSS,True,6,0.001
 150-4-13,150,4,13,5,CSS,True,13,0.0
+150-44-6,150,44,6,9,CSS,True,6,0.0
 150-53-11,150,53,11,12,stabilizer,True,11,0.0
 150-53-12,150,53,12,12,stabilizer,True,12,0.0
 150-62-7,150,62,7,10,stabilizer,True,7,0.0
@@ -566,6 +576,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 152-78-2,152,78,2,8,CSS,True,2,0.859
 153-6-10,153,6,10,5,CSS,True,10,0.0
 153-6-15,153,6,15,6,CSS,True,15,0.0
+154-48-6,154,48,6,13,CSS,True,6,0.003
 154-6-11,154,6,11,5,CSS,True,11,0.0
 154-6-14,154,6,14,6,CSS,True,14,0.0
 154-6-16,154,6,16,6,CSS,True,16,0.0
@@ -588,13 +599,17 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 156-80-6,156,80,6,12,stabilizer,True,6,0.001
 158-52-3,158,52,3,19,CSS,True,3,0.627
 158-53-3,158,53,3,19,CSS,True,3,0.627
+158-56-6,158,56,6,14,CSS,True,6,0.003
 159-36-5,159,36,5,6,CSS,True,5,0.0
 159-37-5,159,37,5,6,CSS,True,5,0.0
 159-40-3,159,40,3,6,CSS,True,3,0.047
+159-81-3,159,81,3,10,CSS,True,3,0.047
 16-10-1,16,10,1,5,CSS,True,1,0.547
 16-10-2,16,10,2,8,CSS,True,2,0.313
 16-10-3,16,10,3,12,stabilizer,True,3,0.118
 16-11-2,16,11,2,8,CSS,True,2,0.384
+16-12-2,16,12,2,14,CSS,True,2,0.387
+16-14-2,16,14,2,16,CSS,True,2,0.502
 16-2-4,16,2,4,4,CSS,True,4,0.005
 16-2-5,16,2,5,6,stabilizer,True,5,0.0
 16-4-4-b,16,4,4,6,CSS,True,4,0.006
@@ -626,6 +641,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 160-6-9,160,6,9,6,CSS,True,9,0.0
 160-60-2,160,60,2,6,CSS,True,2,0.682
 160-66-8,160,66,8,10,stabilizer,True,8,0.0
+160-76-4,160,76,4,10,CSS,True,4,0.016
 160-8-14,160,8,14,7,CSS,True,14,0.0
 160-80-2,160,80,2,8,CSS,True,2,0.604
 161-12-10,161,12,10,8,CSS,True,10,0.0
@@ -649,6 +665,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 164-4-19,164,4,19,8,CSS,True,19,0.0
 164-43-10,164,43,10,8,stabilizer,True,10,0.0
 164-82-2,164,82,2,4,CSS,True,2,0.967
+165-34-6,165,34,6,5,stabilizer,True,6,0.0
 165-36-17,165,36,17,10,stabilizer,True,17,0.0
 165-43-3,165,43,3,6,CSS,True,3,0.171
 166-2-18,166,2,18,6,CSS,True,18,0.0
@@ -666,6 +683,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 168-14-12,168,14,12,7,CSS,True,12,0.0
 168-14-14,168,14,14,7,CSS,True,14,0.0
 168-16-10,168,16,10,6,CSS,True,10,0.0
+168-16-12,168,16,12,7,CSS,True,12,0.0
 168-16-15,168,16,15,8,CSS,True,15,0.0
 168-16-16,168,16,16,8,CSS,True,16,0.0
 168-18-10,168,18,10,7,CSS,True,10,0.0
@@ -674,6 +692,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 168-22-7,168,22,7,7,CSS,True,7,0.0
 168-24-6,168,24,6,6,CSS,True,6,0.001
 168-24-8,168,24,8,7,CSS,True,8,0.0
+168-24-9,168,24,9,7,CSS,True,9,0.0
 168-28-10,168,28,10,8,CSS,True,10,0.0
 168-29-8,168,29,8,6,CSS,True,8,0.0
 168-4-14-b,168,4,14,5,CSS,True,14,0.0
@@ -708,6 +727,8 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 170-32-14,170,32,14,10,CSS,True,14,0.0
 170-34-8,170,34,8,9,CSS,True,8,0.0
 170-37-16,170,37,16,10,stabilizer,True,16,0.0
+170-48-6,170,48,6,13,CSS,True,6,0.002
+170-48-8,170,48,8,14,CSS,True,8,0.0
 170-52-3,170,52,3,19,CSS,True,3,0.647
 170-70-8,170,70,8,10,stabilizer,True,8,0.0
 170-8-20,170,8,20,10,CSS,True,20,0.0
@@ -719,6 +740,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 172-48-8,172,48,8,13,CSS,True,8,0.0
 173-1-23,173,1,23,6,stabilizer,True,23,0.0
 173-4-17,173,4,17,6,CSS,True,17,0.0
+174-29-9,174,29,9,6,stabilizer,True,9,0.0
 174-4-18,174,4,18,6,CSS,True,18,0.0
 175-12-7,175,12,7,6,CSS,True,7,0.0
 175-38-18,175,38,18,10,stabilizer,True,18,0.0
@@ -749,6 +771,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 18-10-2-b,18,10,2,6,CSS,True,2,0.296
 18-10-2,18,10,2,8,CSS,True,2,0.119
 18-12-2,18,12,2,9,CSS,True,2,0.235
+18-16-2,18,16,2,18,CSS,True,2,0.555
 18-2-5-b,18,2,5,7,CSS,True,5,0.001
 18-2-5-s,18,2,5,5,stabilizer,True,5,0.0
 18-2-5,18,2,5,8,CSS,True,5,0.0
@@ -852,6 +875,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 192-12-12,192,12,12,6,CSS,True,12,0.0
 192-12-14,192,12,14,6,CSS,True,14,0.0
 192-12-16,192,12,16,8,CSS,True,16,0.0
+192-12-17,192,12,17,7,CSS,True,17,0.0
 192-12-8,192,12,8,6,CSS,True,8,0.0
 192-130-3,192,130,3,12,CSS,True,3,0.603
 192-14-18,192,14,18,8,CSS,True,18,0.0
@@ -894,6 +918,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 196-5-6,196,5,6,4,CSS,True,6,0.0
 196-56-6,196,56,6,12,CSS,True,6,0.002
 196-6-20,196,6,20,7,CSS,True,20,0.0
+196-66-6,196,66,6,11,CSS,True,6,0.002
 197-26-8,197,26,8,7,CSS,True,8,0.0
 197-5-7,197,5,7,4,CSS,True,7,0.002
 198-12-7,198,12,7,6,CSS,True,7,0.0
@@ -905,6 +930,8 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 20-12-2,20,12,2,8,CSS,True,2,0.242
 20-13-2,20,13,2,8,CSS,True,2,0.336
 20-14-2,20,14,2,8,CSS,True,2,0.38
+20-16-2,20,16,2,18,CSS,True,2,0.519
+20-18-2,20,18,2,20,CSS,True,2,0.61
 20-2-5,20,2,5,6,CSS,True,5,0.001
 20-2-6-s,20,2,6,6,stabilizer,True,6,0.0
 20-2-6,20,2,6,8,CSS,True,6,0.0
@@ -929,6 +956,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 200-8-18,200,8,18,7,CSS,True,18,0.0
 200-8-9,200,8,9,6,CSS,True,9,0.0
 21-1-7,21,1,7,6,stabilizer,True,7,0.0
+21-12-2,21,12,2,21,stabilizer,True,2,0.427
 21-16-1,21,16,1,7,CSS,True,1,0.799
 21-2-6,21,2,6,8,CSS,True,6,0.0
 21-3-5,21,3,5,8,CSS,True,5,0.0
@@ -936,6 +964,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 21-4-3,21,4,3,8,CSS,True,3,0.015
 21-6-2,21,6,2,6,CSS,True,2,0.08
 21-7-4,21,7,4,6,stabilizer,True,4,0.019
+21-9-4,21,9,4,12,stabilizer,True,4,0.019
 22-11-2,22,11,2,8,CSS,True,2,0.124
 22-12-2,22,12,2,6,CSS,True,2,0.29
 22-15-2,22,15,2,14,CSS,True,2,0.422
@@ -943,6 +972,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 22-17-1,22,17,1,6,CSS,True,1,0.873
 22-2-5,22,2,5,6,CSS,True,5,0.001
 22-2-6,22,2,6,8,CSS,True,6,0.0
+22-20-2,22,20,2,22,CSS,True,2,0.676
 23-1-7-cyclic,23,1,7,6,stabilizer,True,7,0.0
 23-1-7,23,1,7,8,CSS,True,7,0.0
 23-10-2,23,10,2,6,CSS,True,2,0.143
@@ -969,6 +999,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 24-17-1,24,17,1,6,CSS,True,1,0.826
 24-19-1,24,19,1,12,CSS,True,1,0.846
 24-2-6,24,2,6,6,CSS,True,6,0.0
+24-22-2,24,22,2,24,CSS,True,2,0.72
 24-4-4,24,4,4,5,CSS,True,4,0.002
 24-4-5-b,24,4,5,8,CSS,True,5,0.001
 24-4-5,24,4,5,8,CSS,True,5,0.002
@@ -1004,6 +1035,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 26-2-5,26,2,5,6,CSS,True,5,0.0
 26-2-8,26,2,8,8,stabilizer,True,8,0.0
 26-23-1,26,23,1,16,CSS,True,1,0.848
+26-24-2,26,24,2,26,CSS,True,2,0.744
 26-7-2,26,7,2,5,CSS,True,2,0.167
 26-8-4,26,8,4,7,CSS,True,4,0.011
 27-10-1,27,10,1,4,CSS,True,1,0.619
@@ -1039,6 +1071,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 28-23-1,28,23,1,16,CSS,True,1,0.716
 28-23-2,28,23,2,21,CSS,True,2,0.714
 28-25-1,28,25,1,16,CSS,True,1,0.944
+28-26-2,28,26,2,28,CSS,True,2,0.779
 28-3-6,28,3,6,6,stabilizer,True,6,0.001
 28-4-5,28,4,5,6,CSS,True,5,0.001
 28-4-6-b,28,4,6,8,CSS,True,6,0.0
@@ -1085,6 +1118,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 30-23-1,30,23,1,16,CSS,True,1,0.545
 30-24-1,30,24,1,16,CSS,True,1,0.851
 30-26-1,30,26,1,12,CSS,True,1,0.954
+30-28-2,30,28,2,30,CSS,True,2,0.799
 30-4-3,30,4,3,4,CSS,True,3,0.041
 30-4-5,30,4,5,5,CSS,True,5,0.0
 30-4-6,30,4,6,6,CSS,True,6,0.001
@@ -1103,14 +1137,17 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 31-1-7,31,1,7,8,CSS,True,7,0.0
 31-1-9,31,1,9,6,stabilizer,True,9,0.0
 31-10-1,31,10,1,4,CSS,True,1,0.662
+31-10-6,31,10,6,16,stabilizer,True,6,0.001
 31-15-3-b,31,15,3,8,CSS,True,3,0.045
 31-15-3,31,15,3,8,CSS,True,3,0.077
 31-16-5,31,16,5,16,stabilizer,True,5,0.02
+31-20-4,31,20,4,31,stabilizer,True,4,0.152
 31-21-3,31,21,3,16,CSS,True,3,0.191
 31-22-1,31,22,1,16,CSS,True,1,0.4
 31-25-1,31,25,1,12,CSS,True,1,0.931
 31-26-2,31,26,2,18,CSS,True,2,0.739
 31-28-1,31,28,1,16,CSS,True,1,0.954
+31-5-6,31,5,6,15,stabilizer,True,6,0.0
 32-10-2,32,10,2,6,CSS,True,2,0.154
 32-10-4,32,10,4,6,CSS,True,4,0.021
 32-12-2-b,32,12,2,4,CSS,True,2,0.284
@@ -1135,6 +1172,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 32-25-3,32,25,3,24,stabilizer,True,3,0.414
 32-26-2,32,26,2,19,CSS,True,2,0.744
 32-28-1,32,28,1,19,CSS,True,1,0.885
+32-30-2,32,30,2,32,CSS,True,2,0.835
 32-4-7,32,4,7,8,stabilizer,True,7,0.0
 32-6-6-b,32,6,6,16,stabilizer,True,6,0.0
 32-6-6-c,32,6,6,16,stabilizer,True,6,0.0
@@ -1691,11 +1729,15 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 63-21-7,63,21,7,16,CSS,True,7,0.0
 63-22-5,63,22,5,16,CSS,True,5,0.0
 63-27-3,63,27,3,16,CSS,True,3,0.005
+63-29-3,63,29,3,8,CSS,True,3,0.04
 63-3-5,63,3,5,4,CSS,True,5,0.001
 63-31-3,63,31,3,16,CSS,True,3,0.024
 63-34-3,63,34,3,8,CSS,True,3,0.154
 63-35-3,63,35,3,8,CSS,True,3,0.191
+63-39-3,63,39,3,16,CSS,True,3,0.095
+63-41-3,63,41,3,16,CSS,True,3,0.134
 63-42-3,63,42,3,32,CSS,True,3,0.362
+63-43-2,63,43,2,16,CSS,True,2,0.239
 63-48-3,63,48,3,32,CSS,True,3,0.515
 63-7-14,63,7,14,30,stabilizer,True,14,0.0
 63-8-2,63,8,2,4,CSS,True,2,0.09
@@ -1718,6 +1760,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 64-24-3,64,24,3,6,CSS,True,3,0.124
 64-24-8,64,24,8,14,stabilizer,True,8,0.0
 64-26-8,64,26,8,16,CSS,True,8,0.002
+64-28-4,64,28,4,8,CSS,True,4,0.029
 64-32-2,64,32,2,6,CSS,True,2,0.393
 64-33-2,64,33,2,8,CSS,True,2,0.563
 64-34-2,64,34,2,8,CSS,True,2,0.562
@@ -2154,6 +2197,7 @@ slug,n,k,d,w,code_type,witnesses_consistent,erasure_distance,both_p0.1
 98-12-12,98,12,12,9,CSS,True,12,0.0
 98-12-9,98,12,9,7,CSS,True,9,0.0
 98-14-6,98,14,6,6,CSS,True,6,0.0
+98-14-9,98,14,9,6,stabilizer,True,9,0.0
 98-18-10,98,18,10,10,CSS,True,10,0.0
 98-26-7,98,26,7,10,CSS,True,7,0.0
 98-54-2,98,54,2,8,CSS,True,2,0.485
